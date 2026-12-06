@@ -452,6 +452,7 @@ fn key_values(m: &Attributes) -> Vec<KeyValue> {
             any_value(v).map(|value| KeyValue {
                 key: k.clone(),
                 value: Some(value),
+                ..Default::default()
             })
         })
         .collect()
@@ -477,6 +478,7 @@ fn any_value(v: &AttrValue) -> Option<AnyValue> {
                     any_value(v).map(|value| KeyValue {
                         key: k.clone(),
                         value: Some(value),
+                        ..Default::default()
                     })
                 })
                 .collect(),
