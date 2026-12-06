@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.1](https://github.com/grow-codes-packages/signoz/compare/typescript-v0.2.0...typescript-v0.2.1) (2026-12-06)
+
+
+### Dependencies
+
+* **typescript:** Bump cross-spawn from 7.0.6 to 7.1.2 in /typescript ([#28](https://github.com/grow-codes-packages/signoz/issues/28)) ([395747b](https://github.com/grow-codes-packages/signoz/commit/395747b8301bf220059999357addbfedd5fe9ef4))
+* **typescript:** Bump the typescript group across 1 directory with 6 updates ([#25](https://github.com/grow-codes-packages/signoz/issues/25)) ([2e22c14](https://github.com/grow-codes-packages/signoz/commit/2e22c1403139cb301cde7d0e2500ceb8b1e73c6d))
+
 ## [0.2.0](https://github.com/grow-codes-packages/signoz/compare/typescript-v0.1.1...typescript-v0.2.0) (2026-11-20)
 
 

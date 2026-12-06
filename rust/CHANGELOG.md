@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/grow-codes-packages/signoz/compare/rust-v0.2.0...rust-v0.2.1) (2026-12-06)
+
+
+### Dependencies
+
+* **rust:** Bump the rust group across 1 directory with 2 updates ([#27](https://github.com/grow-codes-packages/signoz/issues/27)) ([fcc2880](https://github.com/grow-codes-packages/signoz/commit/fcc2880a851f8ec62f94010ae35c51116454ee25))
+
 ## [0.2.0](https://github.com/grow-codes-packages/signoz/compare/rust-v0.1.1...rust-v0.2.0) (2026-11-20)
 
 
