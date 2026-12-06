@@ -5,7 +5,7 @@ import { Metadata, credentials as grpcCredentials } from "@grpc/grpc-js";
 import { OTLPTraceExporter as OtlpGrpcExporter } from "@opentelemetry/exporter-trace-otlp-grpc";
 import { OTLPTraceExporter as OtlpProtoExporter } from "@opentelemetry/exporter-trace-otlp-proto";
 import { CompressionAlgorithm } from "@opentelemetry/otlp-exporter-base";
-import type { SpanExporter } from "@opentelemetry/sdk-trace-base";
+import type { SpanExporter } from "@opentelemetry/sdk-trace";
 import { ConfigError, LANGUAGE, PACKAGE_KEY, SDK_VERSION, type TlsOptions } from "./core/index.js";
 import { SignozConfig, type SignozConfigOptions } from "./config.js";
 import { endpointFor, otlpHeaders, otlpHttpUrl } from "./otlp.js";
